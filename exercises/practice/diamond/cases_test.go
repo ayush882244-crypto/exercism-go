@@ -22,7 +22,7 @@ var testCases = []testCase{
 		expectedError: nil,
 	},
 	{
-		description: "Diamond containing only the letter B",
+		description: "Small diamond containing the letters A and B",
 		input:       "B",
 		expected: []string{
 			" A ",
