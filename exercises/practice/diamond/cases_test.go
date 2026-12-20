@@ -22,7 +22,7 @@ var testCases = []testCase{
 		expectedError: nil,
 	},
 	{
-		description: "Degenerate case with no row containing 3 distinct groups of spaces",
+		description: "Diamond containing only the letter B",
 		input:       "B",
 		expected: []string{
 			" A ",
